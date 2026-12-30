@@ -1,0 +1,8 @@
+{
+  "name": "Remix Universal EXE Builder",
+  "description": "AI-powered Windows executable packaging platform with Tauri-first optimization, automated repair loop, runtime smoke testing, and artifact management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "packageVersion": "4.1-v3.2",
+  "repository": "ronaldmorgan99-tech/windows-build-worker",
+  "baseCommit": "0d4e5b21b65614b64d8ff38d47770e6e149bb699",
+  "targetBranch": "phase-4/security-and-live-retrieval",
+  "generatedAt": "2026-11-03T19:59:39.070Z",
+  "archiveName": "phase-4-1-v3-2-security-and-functional-closure.zip",
+  "files": [
+    {
+      "path": "server.ts",
+      "sizeBytes": 157907,
+      "sha256": "8c180de4dd0b71beab144eed70f242172a91a0c3e7b3c261c0d4590fca19e390"
+    },
+    {
+      "path": "server/workerAuthSecurity.ts",
+      "sizeBytes": 71673,
+      "sha256": "d607669ec8325eb2c8b95bd53707c7f20b488620a51d1494e7c54ff101d9e8e8"
+    },
+    {
+      "path": "server/workerManager.ts",
+      "sizeBytes": 87785,
+      "sha256": "bd24e2f863c6db04af4031e5638f60aecd13df419d796cf6bdfeb269720cb734"
+    },
+    {
+      "path": "server/gitHubArtifactSync.ts",
+      "sizeBytes": 80380,
+      "sha256": "63a8b8a2cc40c75a9f211103c4a8d6cbc0d9bb8544d6255b11cea5b04540a142"
+    },
+    {
+      "path": "server/gitHubRepoSync.ts",
+      "sizeBytes": 135913,
+      "sha256": "f1c4440f190f6811ffce981e3e889274681e032ac60273ba2d27f82be41ede13"
+    },
+    {
+      "path": "src/utils/jobAuthTokenStore.ts",
+      "sizeBytes": 14183,
+      "sha256": "d43470223772672566fd373dc344d11cbbd7bb4a05829717ae191835f7021462"
+    },
+    {
+      "path": "src/types/build.ts",
+      "sizeBytes": 12432,
+      "sha256": "0ca121ad1dbe81e05a4f0f043661913fe9bf0ba97fed6059c168e9c4374082bd"
+    },
+    {
+      "path": "src/App.tsx",
+      "sizeBytes": 35672,
+      "sha256": "fb52b9490dff7adb0e1d4b275b013d259925ab3d2a186c875159fb2061437155"
+    },
+    {
+      "path": "src/services/buildRunner.ts",
+      "sizeBytes": 24949,
+      "sha256": "6d8acc041cfd7b33ef191e5caf154d2f1cdc463ec446f693935841f9d91dc825"
+    },
+    {
+      "path": "src/components/tabs/FilesTab.tsx",
+      "sizeBytes": 9505,
+      "sha256": "915d0d40ba75e06b17dddf74a2cfff341038b7ab8358285d7d6024cb333d7ace"
+    },
+    {
+      "path": "src/components/tabs/ArtifactTab.tsx",
+      "sizeBytes": 20135,
+      "sha256": "01a943d18687c467ba834183b742e89854f0415bb1f228e32a3b8b84d91211de"
+    },
+    {
+      "path": "src/services/desktopArtifactDownloader.ts",
+      "sizeBytes": 58625,
+      "sha256": "ea88346f547d8f065c6df00cac3675e83bbd409be932121903e977e4ce15ca35"
+    },
+    {
+      "path": "src/components/WindowsBuilderModal.tsx",
+      "sizeBytes": 159752,
+      "sha256": "b54e2222371825dd0e4e66478fec9be7700c70d3504dba2ceb632c8a8d924496"
+    },
+    {
+      "path": "src/services/nativeHttpTransport.ts",
+      "sizeBytes": 16643,
+      "sha256": "82299c2e0978048b0be7f5557a97c097726b779cbdb64a78831d161dfd0cb96d"
+    },
+    {
+      "path": "src/services/clientGitHubService.ts",
+      "sizeBytes": 188407,
+      "sha256": "59f8a9af8b2467c37ac3069d637fc4c4caf59ddeebb99de336d3cd1870e39a5c"
+    },
+    {
+      "path": "src/utils/workflowGenerator.ts",
+      "sizeBytes": 258494,
+      "sha256": "6c463f0f3e4dfe500356ee7bf4d562e62e1c89d335821ab28e964bf97bf49740"
+    },
+    {
+      "path": ".github/workflows/windows-build.yml",
+      "sizeBytes": 242054,
+      "sha256": "9890ae99e778586e5ba4e07233a8b94d9cf183f7989e721d5527228d4b3f3ba5"
+    },
+    {
+      "path": ".env.example",
+      "sizeBytes": 445,
+      "sha256": "b6d12c728de0aac8b0bc6239e53aa8088c1431bcb4f9a3d61e5e8a2df1c7c400"
+    },
+    {
+      "path": "tests/test-source-zip.ts",
+      "sizeBytes": 191964,
+      "sha256": "6f31f06c1a40c74055c668f319d76bfa1acc16d478aff4753854f835f6a7bee4"
+    },
+    {
+      "path": "tests/test-phase4-1-security-and-oidc.ts",
+      "sizeBytes": 160414,
+      "sha256": "79a96e54a8d30210555bc450f066944c2ef09e6cdf56eeec9eb2b96390edcf02"
+    },
+    {
+      "path": "tests/test-phase4-github-release-delivery.ts",
+      "sizeBytes": 43067,
+      "sha256": "83cb70553c9cbc134ea79caa92e491854019dafb6423204666b1fec02fc4bdf2"
+    },
+    {
+      "path": "tests/test-artifact-quota-and-release-fallback.ts",
+      "sizeBytes": 127108,
+      "sha256": "06c2123655915b5b3769f00d1e3b0fc606a1f56863933e45d32542921a0e6acf"
+    },
+    {
+      "path": "tests/test-double-zip-download.ts",
+      "sizeBytes": 24814,
+      "sha256": "94852d552273c99e8c151b81ad010dca44027f3cc269df33187dc14cc9c3869d"
+    },
+    {
+      "path": "PHASE4-1-README.md",
+      "sizeBytes": 10778,
+      "sha256": "cf3d7770362eb458fe6a1aa4175391f74ea0fb8723d92fa69558309c9fa76403"
+    },
+    {
+      "path": "SECURITY-REVIEW.md",
+      "sizeBytes": 6900,
+      "sha256": "915dcd4189db8061d38187a0fbca19476957a6daaaeb46152e390560a1b7f632"
+    },
+    {
+      "path": "VERIFICATION-RESULTS.md",
+      "sizeBytes": 6721,
+      "sha256": "454993f880034e72719ab13aa5417e968544a5040a7c802990f1988e18d1bb63"
+    }
+  ]
+}
